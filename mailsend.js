@@ -11,8 +11,8 @@ const transporter = nodemailer.createTransport({
   },
 });
 
-function sendMail(to, sub, msg) {
-  transporter.sendMail({
+async function sendMail(to, sub, msg) {
+  await transporter.sendMail({
     to: to,
     subject: sub,
     html: msg,
@@ -22,7 +22,7 @@ function sendMail(to, sub, msg) {
 }
 
 sendMail(
-  "sirajuddinkhan7718@gmail.com",
+  "farhinkhan151@gmail.com",
   "This is subject",
   "This is test message",
 );
